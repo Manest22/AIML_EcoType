@@ -216,3 +216,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large datasets
+data/*.data
+data/*.csv
+
+# Large trained models
+models/*.pkl
+
+# Python cache
+pycache/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
